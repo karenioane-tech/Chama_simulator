@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated simulation output
+results.json
+
+# VS Code workspace
+.vscode/
+
+# macOS artifacts
+.DS_Store
